@@ -1,7 +1,7 @@
 {
   "name": "ci-demo-project-owais_saud",
   "version": "1.0.0",
-  "description": "",
+  "description": "DevOps Experiment 3 - Jenkins CI Pipeline",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Running automated tests ...\" && exit 0"
